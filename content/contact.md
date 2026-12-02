@@ -21,6 +21,7 @@ SZL Suchtzentrum Leipzig gGmbH</p>
 </div>
 </div>
 
+<!--
 ## Projektteam
 
 {#
@@ -65,6 +66,7 @@ SZL Suchtzentrum Leipzig gGmbH</p>
 SZL Suchtzentrum Leipzig gGmbH</p>
 </div>
 </div>
+-->
 
 ## Projektpartner
 
